@@ -225,7 +225,7 @@ After deployment, the application should be accessible through the following URL
 - Statistics dashboard: `https://USERNAME.github.io/REPOSITORY/statistics.html`
 - Assignment metadata: `https://USERNAME.github.io/REPOSITORY/info.json`
 
-**Deployed Application URL:** Add the actual working GitHub Pages URL here.
+**Deployed Application URL:** https://vistula-team-project-73495.github.io/vistula-task-manager-extended/
 
 ## Team Collaboration – GitHub Pull Requests
 
